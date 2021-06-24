@@ -3,6 +3,7 @@ If you want to contribute you can, here I have some ideas. Some are a WIP and I 
 
 - [ ] Documentation for core libraries as API reference.
 - [ ] Documentation how to do a script
+- [ ] Make a sloth Theme for Shell PROPMT
 - [X] Sloth custom aliases for `dotly` and `dot` commands
 - [ ] Sloth custom command that keeps compatibility with dotly commands (`dot` and `dotly`).
 - [ ] **Script creation from template (this is done and I will merge it soon).**
