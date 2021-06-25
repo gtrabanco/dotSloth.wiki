@@ -6,6 +6,7 @@ If you want to contribute you can, here I have some ideas. Some are a WIP and I 
 - [ ] Make a sloth Theme for Shell PROPMT
 - [ ] Integrate [bats](https://github.com/bats-core/bats-core) test
 - [ ] Make tests for libraries and scripts
+- [ ] Add java style docbloc and make the documentation with [bashdoc](https://github.com/dustinknopoff/bashdoc).
 - [X] Sloth custom aliases for `dotly` and `dot` commands
 - [ ] Sloth custom command that keeps compatibility with dotly commands (`dot` and `dotly`).
 - [X] **Script creation from template (this is done and I will merge it soon).**
