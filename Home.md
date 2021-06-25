@@ -20,5 +20,6 @@ If you want to contribute you can, here I have some ideas. Some are a WIP and I 
 - [ ] Improve error handling in all scripts and libraries (maybe not necessary but needs at least, a review).
 - [ ] **Move files to inside your dotfiles from shell and add it to `symlinks/conf.yaml` file automatically (almost done).**
 - [ ] **Managing secrets (almost done). Needs a refactor and some fixes.**
+- [ ] Intregrate [Fig](https://fig.io/docs/getting-started) as autocompletion helper.
 
 It is important to keep compatibility with dotly scripts.
