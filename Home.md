@@ -25,8 +25,8 @@ If you want to contribute you can, here I have some ideas. Some are a WIP and I 
 It is important to keep compatibility with dotly scripts.
 
 ## Marketplace Roadmap
-- Migration scripts
-- Dotbot yaml migration files as Sloth Framework do.
-- Themes
-- Binaries (or scripts that are stored in `$HOME/bin` or `$DOTFILES_PATH/bin`). If binary is larger than 5MB should be in the `$HOME/bin`.
-- A way to import/export installed scripts and all stuff as package managers do and have fit dotfiles.
+- [ ] Migration scripts
+- [ ] Dotbot yaml migration files as Sloth Framework do.
+- [ ] Themes
+- [ ] Binaries (or scripts that are stored in `$HOME/bin` or `$DOTFILES_PATH/bin`). If binary is larger than 5MB should be in the `$HOME/bin`.
+- [ ] A way to import/export installed scripts and all stuff as package managers do and have fit dotfiles.
