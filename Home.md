@@ -4,6 +4,7 @@ If you want to contribute you can, here I have some ideas. Some are a WIP and I 
 - [ ] Documentation for core libraries as API reference.
 - [ ] Documentation how to do a script
 - [ ] Make a sloth Theme for Shell PROPMT
+- [ ] Make installer and restorer to be in the same file
 - [ ] Integrate [bats](https://github.com/bats-core/bats-core) test
 - [ ] Make tests for libraries and scripts
 - [ ] Add java style docbloc and make the documentation with [bashdoc](https://github.com/dustinknopoff/bashdoc).
