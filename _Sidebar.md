@@ -2,4 +2,6 @@
 * [[Getting Started]]
 * [[Adding custom installation scripts]]
 * [[Creating your own scripts]]
-* [[Linting and shell syntax checking]]
+* [[Linter and shell syntax checking]]
+* [[Contributing]]
+* [[Roadmap]]
