@@ -25,6 +25,7 @@ If you want to contribute you can, here I have some ideas. Some are a WIP and I 
 - [ ] Intregrate [Fig](https://fig.io/docs/getting-started) as autocompletion helper.
 - [ ] Typescript shell scripts core (almost done in Dotly but I prefer other way to include the scripts keeping same way of define arguments as in current shell scripts).
 - [ ] PowerShell Scripts compatibility
+- [ ] Migrate from [denisidoro docpars](https://github.com/denisidoro/docpars) to [docopts shell](https://github.com/docopt/docopts) (!! PRIORITY)
 
 It is important to keep compatibility with dotly scripts.
 
