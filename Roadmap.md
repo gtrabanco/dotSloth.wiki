@@ -11,7 +11,8 @@ If you want to contribute you can, here I have some ideas. Some are a WIP and I 
 - [X] Sloth custom aliases for `dotly` and `dot` commands
 - [ ] Sloth custom command that keeps compatibility with dotly commands (`dot` and `dotly`).
 - [X] **Script creation from template (this is done and I will merge it soon).**
-- [ ] *Install on WSL from a Powershell Script (I am Working on this, right now).*
+- [ ] *Install on WSL from a Powershell Script (I am Working on this but is not the most important thing right now, right now).*
+- [ ] Restore dotfiles in WSL from PowerShell
 - [X] **Automatic Updates (it is done and I will merge it soon through PR).**
 - [X] **Separate .bashrc and .zshrc and dotly loading (it is done and I will merge it soon). This makes easier to update any core features.**
 - [ ] Scripts Marketplace (Almost done in feature/marketplace)
@@ -22,6 +23,8 @@ If you want to contribute you can, here I have some ideas. Some are a WIP and I 
 - [ ] **Move files to inside your dotfiles from shell and add it to `symlinks/conf.yaml` file automatically (almost done).**
 - [ ] **Managing secrets (almost done). Needs a refactor and some fixes.**
 - [ ] Intregrate [Fig](https://fig.io/docs/getting-started) as autocompletion helper.
+- [ ] Typescript shell scripts core (almost done in Dotly but I prefer other way to include the scripts keeping same way of define arguments as in current shell scripts).
+- [ ] PowerShell Scripts compatibility
 
 It is important to keep compatibility with dotly scripts.
 
