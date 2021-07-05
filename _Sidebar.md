@@ -7,6 +7,7 @@
 * [[Resolving dependencies]]
 * [[Linter and shell syntax checking]]
 * [[Restoring your previous dotfiles]]
+* [[Adding a package manager]]
 * [[Contributing]]
 * [[Contributing to the marketplace]]
 * [[Roadmap]]
