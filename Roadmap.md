@@ -7,8 +7,8 @@ If you want to contribute you can, here I have some ideas. Some are a WIP and I 
 - [ ] Add java style docbloc and make the documentation with [bashdoc](https://github.com/dustinknopoff/bashdoc).
 
 ## UX
-- [ ] Make a sloth Theme for Shell PROPMT
-- [ ] Make installer and restorer to be in the same file
+- [ ] Make a sloth Theme for Shell PROPMT (Partially done, just for bash by the moment and it is pretty cool).
+- [ ] Make installer and restorer to be in the same file
 
 ## Testing
 - [ ] Integrate [bats](https://github.com/bats-core/bats-core) test
