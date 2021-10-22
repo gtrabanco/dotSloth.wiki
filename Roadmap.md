@@ -1,4 +1,3 @@
-# Roadmap
 If you want to contribute you can, here I have some ideas. Some are a WIP and I am developing some of them. The cross for a task done, mean that it is merged in master.
 
 ## Documentation
